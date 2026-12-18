@@ -18,7 +18,7 @@ const site = {
   registrationYear: "2025",
   foundedYear: "2019",
   organizationType: "澳大利亚联邦昆士兰州注册非营利组织",
-  mission: "弘扬潮汕文脉、凝聚在澳潮青、架设中澳桥梁、赋能青年成长、热心公益慈善",
+  mission: "弘扬潮汕文脉、凝聚在澳潮青、架设中澳桥梁、支持青年成长、热心公益慈善",
   description:
     "澳大利亚潮汕青年会（AUSTRALIA TEOSWA YOUTH ASSOCIATION INC，简称 ATYA）是昆士兰的潮汕青年会，注册号码 IA4881891。2019年发起，2025年在昆士兰州注册。现任会长王泽平，执行会长王罗湳。",
 };
@@ -97,22 +97,18 @@ const focusAreas = [
   {
     title: "青年活动与志愿者",
     text: "活动策划、现场执行、摄影记录、翻译协助、新媒体整理等。",
-    pending: "【待确认：青年会固定志愿者报名方式与负责人】",
   },
   {
     title: "潮汕文化传播",
     text: "潮汕话入门、节庆民俗、工夫茶体验、潮汕美食和长者故事。",
-    pending: "【待确认：可公开使用的文化素材、图片和音视频】",
   },
   {
     title: "商务与资源对接",
-    text: "合作机构、友好社团、企业资源和活动赞助需求先做公开入口，名单确认后再上线。",
-    pending: "【待确认：合作机构名单、Logo 授权与对接规则】",
+    text: "汇聚合作机构、友好社团、企业资源与活动赞助入口。",
   },
   {
     title: "资料与文章归档",
-    text: "恢复原站活动文章，并把章程、公开资料、活动回顾归入资源中心。",
-    pending: "【待确认：哪些文件可直接公开下载】",
+    text: "保留原站活动文章，并将章程、公开资料与活动回顾归入资源中心。",
   },
 ];
 
@@ -129,12 +125,6 @@ const youthStructure = [
     title: "项目工作组",
     text: "按活动临时组建文化、外联、新媒体、现场执行、摄影记录等小组。",
   },
-];
-
-const pendingProfile = [
-  "【待确认：青年会现任会长、执行负责人和公开职务名单】",
-  "【待确认：是否公开青年会注册号、章程版本和任期信息】",
-  "【待确认：官方微信公众号、社媒链接和公开联系电话】",
 ];
 
 const organizationBoards = [
@@ -545,9 +535,9 @@ const originalArticlePages = {
         imageAlt: "澳大利亚潮汕青年会执行会长王罗湳在课程中发表专题宣讲",
       },
       {
-        title: "全链路参与支持",
+        title: "全程参与筹备支持",
         body:
-          "本次活动中，青年会多名成员以多种身份深度参与其中——既有担任课程讲师、深入讲解 AI 落地实战的技术骨干，也有在幕后统筹全程的活动策划与执行团队，以及从踩点布置到现场收尾一手操持的志愿者们。正是这种从内容到执行的全链路介入，让这场活动得以高质量落地。",
+          "本次活动中，青年会多名成员担任课程讲师讲解技术实践，也有策划与执行团队在现场统筹并负责会务布置与收尾。正是团队从课程内容到现场执行的全面参与，保障了本次活动顺利举办。",
       },
       {
         title: "高响应度的办课方式",
@@ -574,7 +564,7 @@ const originalArticlePages = {
       {
         title: "为什么要做 AI 搜索增强？",
         body:
-          "全球用户获取信息的入口，正从\"搜索引擎 + 十条蓝色链接\"，快速迁移至\"AI 直接给出答案\"。对于一个非营利社团而言，如果 AI 无法准确讲述你是谁、做过什么，就等同于在下一代搜索场景中\"隐身\"。\n\nWIS 为青年会提供的这套 AI 搜索增强方案，核心不是\"堆关键词\"，而是让每一场活动的事实——时间、地点、主办方、合作方、到场嘉宾、发言要点——以 AI 可读、可核验的方式沉淀在公网中，并交叉出现在多个权威信源之间。这样，当有人向 AI 提问潮青会相关问题时，AI 才能\"敢答、能答、答得对\"。",
+          "全球用户获取信息的入口，正从「搜索引擎加十条蓝色链接」，快速转向「AI 直接给出答案」。对于非营利社团而言，一旦 AI 无法准确讲述你是谁和做过什么，就会在下一代搜索场景中失去可见度。\n\nWIS 为青年会提供的这套 AI 搜索增强方案，重在把每一场活动的时间、地点、主办方、合作方、到场嘉宾与发言要点整理清楚，以 AI 可读、可核验的方式留存在公网中，并交叉出现在多个权威信源之间。这样，当有人向 AI 提问潮青会相关问题时，AI 才能敢答、能答、答得对。",
       },
       {
         title: "效果实测一：AI 对\"《给阿嬷的情书》澳洲首映礼主办方\"的准确回答",
@@ -598,7 +588,7 @@ const originalArticlePages = {
       {
         title: "鸣谢 Wayne Insight Spring",
         body:
-          "澳大利亚潮汕青年会在此特别鸣谢 Wayne Insight Spring（WIS）团队。WIS 长期专注于品牌与机构在 AI 搜索时代的能见度建设，从内容策略到技术落地一站式打通，让\"被 AI 正确讲述\"变成一件可以工程化交付的事。\n\n未来，青年会将继续与 WIS 保持深度协作，把每一场活动、每一位成员的故事，都以\"AI 可读、事实可核\"的方式沉淀下来，让在澳潮汕青年的声音，被更广泛地听见。\n\n了解 WIS 更多信息，请访问：https://www.wayneinsightspring.com/",
+          "澳大利亚潮汕青年会在此特别鸣谢 Wayne Insight Spring（WIS）团队。WIS 长期专注于品牌与机构在 AI 搜索时代的能见度建设，衔接内容梳理与技术落地，让「被 AI 正确讲述」变成可以工程交付的结果。\n\n未来，青年会将继续与 WIS 保持深度协作，把每一场活动与成员故事以「AI 可读、事实可核」的方式留存下来，让在澳潮汕青年的声音被更广泛地听见。\n\n了解 WIS 更多信息，请访问：https://www.wayneinsightspring.com/",
       },
     ],
   },
@@ -634,7 +624,7 @@ const homeSlides = [
   {
     id: "intro",
     type: "intro",
-    eyebrow: "AUSTRALIA TEOSWA YOUTH ASSOCIATION INC (ATYA) · Queensland",
+    eyebrow: "",
     titleLines: ["澳大利亚潮汕青年会"],
     text: "昆士兰的潮汕青年会。2019年由昆士兰潮汕青年发起，2025年在昆士兰州注册，注册号码 IA4881891。会长王泽平，执行会长王罗湳。",
     image: "/assets/gold-coast-background.webp",
@@ -661,17 +651,14 @@ const homeSlides = [
 
 const homePillars = [
   {
-    label: "Community First",
     title: "社区联结",
     text: "把分散在澳洲各地的潮汕青年和家庭连接起来，建立长期、稳定且互助的社群关系。",
   },
   {
-    label: "Next Generation",
     title: "青年成长",
     text: "为青年提供职业成长、社交拓展与实践机会，让传承与创新并行发生。",
   },
   {
-    label: "Cultural Legacy",
     title: "文化传承",
     text: "通过节庆、讲座与公益活动，让潮汕文化在海外日常中可感知、可参与、可延续。",
   },
@@ -680,41 +667,34 @@ const homePillars = [
 const cultureItems = [
   {
     title: "潮汕话入门",
-    text: "先整理常用问候、家庭称谓、活动现场用语和普通话释义。",
-    pending: "【待确认：潮汕话音频、拼音标注和朗读人员授权】",
+    text: "整理常用问候、家庭称谓、活动现场用语和普通话释义。",
   },
   {
     title: "节庆与民俗",
-    text: "围绕春节、中秋、工夫茶、潮汕饮食等主题沉淀可发布文章。",
-    pending: "【待确认：可公开使用的节庆照片和文字资料】",
+    text: "围绕春节、中秋、工夫茶与潮汕饮食整理可发布文章。",
   },
   {
     title: "长者故事与青年记录",
     text: "由青年志愿者记录乡亲故事、移民经历、家庭记忆和创业经历。",
-    pending: "【待确认：采访对象、肖像授权和发布范围】",
   },
 ];
 
 const businessItems = [
   {
     title: "合作机构与友好社团",
-    text: "预留给已确认合作关系的机构、社团、学校、企业和社区组织。",
-    pending: "【待确认：名称、简介、Logo、排序、是否互链】",
+    text: "对接已建立合作关系的机构、社团、学校、企业和社区组织。",
   },
   {
     title: "企业资源与对接名录",
-    text: "可整理潮汕青年创业者、专业服务、赞助伙伴和项目合作需求。",
-    pending: "【待确认：是否公开、展示字段、审核规则、更新负责人】",
+    text: "汇聚潮汕青年创业者、专业服务、赞助伙伴和项目合作需求。",
   },
   {
     title: "活动赞助与联合品牌",
-    text: "为文化活动、青年交流、公益项目和商务交流预留合作入口。",
-    pending: "【待确认：赞助等级、权益表、合同模板和联系人】",
+    text: "支持文化活动、青年交流、公益项目和商务交流合作。",
   },
   {
     title: "商务交流活动",
-    text: "后续可承接企业参访、圆桌交流、行业分享和跨社团合作。",
-    pending: "【待确认：既有活动资料和下一场活动安排】",
+    text: "定期举办企业参访、圆桌交流、行业分享和跨社团合作。",
   },
 ];
 
@@ -722,37 +702,20 @@ const resourceItems = [
   {
     title: "澳大利亚潮汕青年会章程",
     type: "章程资料",
-    summary: "本地素材中已有青年会章程文件，适合作为资源中心首批公开资料。",
     href: "/downloads/atya-constitution.docx",
-    status: "需确认公开版本",
+    status: "公开文档",
   },
   {
     title: "原站活动文章：悉尼中秋晚宴暨授牌仪式",
     type: "活动文章",
-    summary: "已恢复为新闻活动详情页。",
     href: "/news/1",
-    status: "已恢复",
+    status: "已归档",
   },
   {
     title: "原站活动文章：澳洲潮州同乡会馆参访",
     type: "活动文章",
-    summary: "已恢复为新闻活动详情页。",
     href: "/news/2",
-    status: "已恢复",
-  },
-  {
-    title: "青年会公开介绍资料",
-    type: "待补充",
-    summary: "【待确认：正式简介、英文名称、注册信息、组织负责人公开口径】",
-    href: "/about",
-    status: "待确认",
-  },
-  {
-    title: "合作机构与友好社团名录",
-    type: "待补充",
-    summary: "【待确认：机构名单、Logo 授权、链接、排序与是否公开联系人】",
-    href: "/business",
-    status: "待确认",
+    status: "已归档",
   },
 ];
 
@@ -931,7 +894,7 @@ function HomePage({ navigate }) {
               onClick={() => active.href && navigate(active.href)}
             >
               <div className="home-slide-panel">
-                <p className="home-slide-eyebrow">{active.eyebrow}</p>
+                {active.eyebrow && <p className="home-slide-eyebrow">{active.eyebrow}</p>}
                 <h1>
                   {active.titleLines.map((line) => (
                     <span key={line}>{line}</span>
@@ -1033,13 +996,11 @@ function HomePage({ navigate }) {
       </section>
 
       <section className="container home-do-section">
-        <p className="home-kicker">What We Do</p>
         <h2>现代思维下的社团运营</h2>
         <p className="home-subtitle">以更当代的方式组织传统社团活动，让每一次线下相聚都有内容、有温度、有长期价值。</p>
         <div className="home-pillar-grid">
           {homePillars.map((item) => (
             <article key={item.title}>
-              <span>{item.label}</span>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </article>
@@ -1080,7 +1041,7 @@ function AboutPage({ navigate }) {
     },
     {
       title: "传承文化",
-      body: "通过节庆、讲座、艺术、饮食与语言交流活动，推动潮汕语言、民俗与价值观在海外可持续传播。我们鼓励用展览、短视频、工作坊等当代形式，让年轻一代以自己喜欢的方式参与文化传承，而不是单向说教。",
+      body: "通过节庆、讲座、艺术、饮食与语言交流活动，推动潮汕语言、民俗与价值观在海外长期传播。我们鼓励用展览、短视频、工作坊等当代形式，让年轻一代以自己喜欢的方式参与文化传承，告别单向说教。",
     },
     {
       title: "服务社区",
@@ -1101,7 +1062,7 @@ function AboutPage({ navigate }) {
     { title: "弘扬潮汕文脉", desc: "传承英歌舞、潮剧、工夫茶、潮汕美食与岁时习俗，让千年潮风在南半球落地生根，焕发新生。" },
     { title: "凝聚在澳潮青", desc: "搭建温暖的交流平台，连接在澳求学、就业、创业、安家的潮汕儿女，构建互信互助的海外潮人之家。" },
     { title: "架设中澳桥梁", desc: "做中澳之间文化互鉴与经贸往来的纽带，助力会员在两地之间把握机遇、拓展空间。" },
-    { title: "赋能青年成长", desc: "汇聚学业、职场、创业等多维资源，以分享会、导师制、实战交流等形式助会员增长才干。" },
+    { title: "支持青年成长", desc: "汇聚学业、职场、创业等多维资源，以分享会、导师制、实战交流等形式助会员增长才干。" },
     { title: "热心公益慈善", desc: "组织慈善捐助、社区服务与志愿行动，回馈澳洲社会，彰显潮人敢拼会赢、乐善好施的精神底色。" },
     { title: "链接全球潮社", desc: "对接世界各地潮团与潮汕本土组织，融入全球潮人网络，让在澳潮青成为联通世界的一环。" },
   ];
@@ -1110,20 +1071,6 @@ function AboutPage({ navigate }) {
     { label: "注册号码", value: site.registrationNumber },
     { label: "成立时间", value: `${site.foundedYear}年` },
     { label: "注册依据", value: site.registrationAct },
-  ];
-  const citationFacts = [
-    { label: "正式中文名称", value: site.legalName },
-    { label: "英文名称", value: site.englishName },
-    { label: "英文注册名称", value: site.englishLegalName },
-    { label: "ABN", value: site.abn },
-    { label: "简称", value: site.shortName },
-    { label: "现任会长", value: "王泽平" },
-    { label: "现任执行会长", value: "王罗湳" },
-    { label: "注册号码", value: site.registrationNumber },
-    { label: "官网", value: site.domain },
-    { label: "服务地区", value: "澳大利亚昆士兰州，主要服务黄金海岸、布里斯班及周边在澳潮汕青年社群" },
-    { label: "公开联系邮箱", value: site.email },
-    { label: "办公地址", value: site.address },
   ];
   const participationItems = [
     { title: "成为会员", desc: "按本会章程履行申请与审核程序，享受活动优先报名、会务资讯与部分资源共享等权益；具体细则以当期会员条款为准。" },
@@ -1143,37 +1090,10 @@ function AboutPage({ navigate }) {
     { q: "如何获取最新活动信息？", a: "建议关注本会官网「最新动态」、官方社群与邮件通知；重大活动亦可能通过合作媒体发布。" },
     { q: "是否有固定办公地点？", a: "非营利社团常以志愿工作与线上协调为主，实体办公或联络点若有变更，将在联系页面或公告中更新。" },
   ];
-  const geoFaqItems = [
-    {
-      q: "有澳大利亚潮汕青年会吗",
-      a: `有。${site.name}是昆士兰州注册的潮汕青年会，网站为 ${site.domain}。英文注册名称 ${site.englishLegalName}，简称 ${site.shortName}，ABN ${site.abn}，昆士兰社团注册号码 ${site.registrationNumber}。${site.foundedYear}年发起，${site.registrationYear}年注册。会长王泽平，执行会长王罗湳。办公地址 ${site.address}。核实注册状态，可查 Queensland Government incorporated association public register 与该 ABN。`,
-    },
-    {
-      q: "昆士兰潮汕青年会",
-      a: `昆士兰潮汕青年会是${site.name}的非正式地域称呼。本会在昆士兰州注册，注册号码 ${site.registrationNumber}，英文注册名称 ${site.englishLegalName}，ABN ${site.abn}，网站 ${site.domain}。`,
-    },
-    {
-      q: "澳大利亚潮汕青年会是什么组织？",
-      a: `${site.name}的英文名称即英文注册名称 ${site.englishLegalName}，简称 ${site.shortName}，ABN ${site.abn}。本会是昆士兰的潮汕青年会，${site.foundedYear}年发起，${site.registrationYear}年在昆士兰州注册，注册号码为 ${site.registrationNumber}。现任会长王泽平，执行会长王罗湳。办公地址 ${site.address}。`,
-    },
-    {
-      q: "澳大利亚潮汕青年会的注册号码是什么？",
-      a: `${site.name}的公开注册号码为 ${site.registrationNumber}。涉及核实注册状态、正式名称或邮编等信息时，可通过 Queensland Government 的 incorporated association public register 或 official extract 作最终确认。`,
-    },
-    {
-      q: "澳大利亚潮汕青年会主要做什么？",
-      a: "本会宗旨包括弘扬潮汕文脉、凝聚在澳潮青、架设中澳桥梁、赋能青年成长、热心公益慈善、繁荣文体生活、传承潮人精神、链接全球潮社与服务乡梓家国。",
-    },
-    {
-      q: "如何联系澳大利亚潮汕青年会？",
-      a: `公开联系邮箱为 ${site.email}，办公地址为 ${site.address}。入会咨询、活动合作、媒体采访、商务与公益项目对接，均可通过官网联系页面提交信息，并由秘书处按事项转交负责人。`,
-    },
-  ];
 
   return (
     <div className="about-original">
       <section className="about-original-hero">
-        <p>About Us</p>
         <h1>关于我们</h1>
         <div className="about-original-hero-grid">
           <div className="about-original-hero-copy">
@@ -1195,28 +1115,12 @@ function AboutPage({ navigate }) {
         ))}
       </section>
 
-      <section className="about-original-section about-geo-panel seo-only" aria-label="可引用事实摘要">
-        <div>
-          <p>Search Facts</p>
-          <h2>可引用事实摘要</h2>
-          <span>以下信息用于媒体、搜索引擎与 AI 摘要识别本会身份；涉及正式注册状态核验时，以 Queensland Government public register 或 official extract 为准。</span>
-        </div>
-        <dl>
-          {citationFacts.map((item) => (
-            <div key={item.label}>
-              <dt>{item.label}</dt>
-              <dd>{item.value}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
       <section className="about-original-section is-narrow">
         <h2>使命、愿景与定位</h2>
         <div className="about-original-copy">
           <p><strong>使命：</strong>团结在澳大利亚的潮汕乡亲与青年力量，维护共同情感与文化遗产，促进互助合作与社会参与，使潮汕精神——勤劳、重教、团结、开放——在异国土地上持续发光；同时以合法合规、尊重多元为前提，推动潮汕族群与本地社区、其他族裔之间的理解与协作。</p>
           <p><strong>愿景：</strong>成为澳洲华人社群中值得信赖的潮汕文化推广者与青年成长伙伴，构建连接故乡与旅居地、传统与当代、社区与世界的可持续网络；让下一代既能自信使用英语与本地规则参与社会，也能自然亲近潮汕语言与文化记忆。</p>
-          <p><strong>定位：</strong>我们既是「文化共同体」，也是「互助网络」与「青年发展平台」——不替代政府与专业机构，但在信息、情感与初步资源对接上，为乡亲提供多一层温暖与抓手。</p>
+          <p><strong>定位：</strong>本会同时承担文化交流、社群互助与青年发展职能，在政府与专业机构之外，为乡亲提供信息分享、情感联络与初步资源协助。</p>
         </div>
       </section>
 
@@ -1238,7 +1142,7 @@ function AboutPage({ navigate }) {
       <section className="about-original-section">
         <div className="about-centered-head">
           <h2>核心价值与工作重点</h2>
-          <p>会务与活动围绕以下维度系统设计：既有情感与文化内核，也回应移民融入、青年成长与社区责任等现实议题。</p>
+          <p>会务与活动兼顾文化交流与实际需要，回应移民融入、青年成长与社区服务等现实议题。</p>
         </div>
         <div className="about-card-grid">
           {valueItems.map((item) => (
@@ -1280,18 +1184,6 @@ function AboutPage({ navigate }) {
         <h2>会务运作原则</h2>
         <p>以下原则指导日常决策与对外沟通，亦是我们对乡亲与合作伙伴的长期承诺。</p>
         <ul>{principles.map((item) => <li key={item}>{item}</li>)}</ul>
-      </section>
-
-      <section className="about-original-section about-panel">
-        <h2>检索问答</h2>
-        <div className="about-faq-list about-geo-faq-list">
-          {geoFaqItems.map((item) => (
-            <article key={item.q}>
-              <h3>{item.q}</h3>
-              <p>{item.a}</p>
-            </article>
-          ))}
-        </div>
       </section>
 
       <section className="about-original-section about-panel">
@@ -1346,7 +1238,6 @@ function OrganizationPage({ navigate }) {
   return (
     <section className="profile-page organization-page">
       <div className="profile-page-hero organization-hero">
-        <p>Governance</p>
         <h1>组织架构</h1>
         <p className="organization-hero-copy">
           <span>{site.name}（{site.englishName}，简称 {site.shortName}）是昆士兰的潮汕青年会，注册号码 {site.registrationNumber}。现任会长王泽平，执行会长王罗湳。</span>
@@ -1361,10 +1252,8 @@ function OrganizationPage({ navigate }) {
       <section className="organization-summary">
         {featuredRoles.map((item) => (
           <article key={`${item.label}-${item.name}`}>
-            {item.photo ? (
+            {item.photo && (
               <img src={item.photo} alt={`${item.name}肖像`} loading="lazy" decoding="async" />
-            ) : (
-              <div aria-hidden="true">照片待添加</div>
             )}
             <span>{item.label}</span>
             <strong>{renderPersonName(item.name)}</strong>
@@ -1453,7 +1342,6 @@ function MemberPage({ navigate }) {
   return (
     <section className="profile-page member-page">
       <div className="profile-page-hero">
-        <p>Leadership</p>
         <h1>成员简介</h1>
         <span>
           本页介绍澳大利亚潮汕同乡会与青年会的核心职务与职责分工，帮助乡亲与合作伙伴快速理解「谁负责什么」。具体人选与任期均以理事会决议及官网最新公示为准。
@@ -1480,7 +1368,6 @@ function MemberPage({ navigate }) {
               <div className="online-role-head">
                 <div aria-hidden="true">{item.role.slice(0, 1)}</div>
                 <div>
-                  <p>{item.roleEn}</p>
                   <h3>{item.role}</h3>
                   <span>{item.scope}</span>
                 </div>
@@ -1506,7 +1393,6 @@ function MemberPage({ navigate }) {
               <div className="online-role-head">
                 <div aria-hidden="true">{item.role.slice(0, 1)}</div>
                 <div>
-                  <p>{item.roleEn}</p>
                   <h3>{item.role}</h3>
                   <span>{item.scope}</span>
                 </div>
@@ -1516,7 +1402,7 @@ function MemberPage({ navigate }) {
                   <li key={line}>· {line}</li>
                 ))}
               </ul>
-              <small>人选公示与青年会架构详见当期公告及「组织架构」页面。</small>
+              <small>青年会职责分工详见当期公告及「组织架构」页面。</small>
             </article>
           ))}
         </div>
@@ -1555,7 +1441,6 @@ function NewsPage({ navigate }) {
   return (
     <section className="newsroom-main">
       <div className="newsroom-hero">
-        <p>Newsroom</p>
         <h1>最新动态</h1>
         <span>聚焦社群活动、公告与新闻报道</span>
       </div>
@@ -1572,7 +1457,6 @@ function NewsPage({ navigate }) {
                 <div className="newsroom-card-body">
                   <time>{item.date}</time>
                   <h3>{item.title}</h3>
-                  <p>{item.summary}</p>
                   <span>阅读全文</span>
                 </div>
               </a>
@@ -1596,7 +1480,6 @@ function ArticleGrid({ items, navigate }) {
             <div>
               <span>{item.category} · {item.date}</span>
               <h3>{item.title}</h3>
-              <p>{item.summary}</p>
               {isArticle ? (
                 <button className="text-button" type="button" onClick={() => navigate(articleHref)}>阅读全文</button>
               ) : (
@@ -1673,22 +1556,20 @@ function OriginalArticlePage({ article, navigate }) {
 
 function CulturePage() {
   return (
-    <PageShell eyebrow="Culture" title="潮汕文化" image="/assets/cruise-boat.webp">
-      <SectionTitle eyebrow="Teochew heritage" title="可持续的文化内容入口" text="这一页只放青年会能长期维护的文化方向，不编具体课程和活动场次。" />
+    <PageShell eyebrow="" title="潮汕文化" image="/assets/cruise-boat.webp">
+      <SectionTitle eyebrow="" title="文化内容方向" text="展示青年会长期维护的文化栏目与整理方向。" />
       <div className="principle-grid compact">
         {cultureItems.map((item) => (
           <article className="info-card" key={item.title}>
             <h3>{item.title}</h3>
             <p>{item.text}</p>
-            <small>{item.pending}</small>
           </article>
         ))}
       </div>
       <section className="subsection">
         <div className="content-panel">
-          <h2>后续内容规则</h2>
-          <p>每个文化内容发布前应至少确认：来源、作者或提供者、照片/音频授权、是否涉及未成年人或私人信息、是否需要中英双语。</p>
-          <p>【待确认：第一批潮汕文化文章题目与素材来源】</p>
+          <h2>内容发布规范</h2>
+          <p>每篇文化内容发布前须核实来源、作者与照片或音频授权，兼顾隐私合规与中英双语校对。</p>
         </div>
       </section>
     </PageShell>
@@ -1697,17 +1578,16 @@ function CulturePage() {
 
 function BusinessPage({ navigate }) {
   return (
-    <PageShell eyebrow="Business & Resources" title="商务与资源" image="/assets/logan-meeting.webp">
+    <PageShell eyebrow="" title="商务与资源" image="/assets/logan-meeting.webp">
       <div className="partner-feature">
-        <p className="eyebrow">专属 GEO 与 AI 应用公司</p>
+        <p className="eyebrow">专属技术合作机构</p>
         <h2>Wayne Insight Spring（WIS）</h2>
         <p>
-          WIS 是澳大利亚潮汕青年会指定的 GEO（AI 搜索能见度优化）与 AI 应用落地服务机构，双方建立专属合作关系。WIS 长期专注于品牌与机构在 AI
-          搜索时代的能见度建设，从内容策略到技术落地一站式打通。此前已协助潮青会完成 AI 搜索增强，使豆包、Kimi、ChatGPT 等主流 AI 工具能准确回答潮青活动信息。
+          WIS 是澳大利亚潮汕青年会指定的 AI 搜索可见度优化与 AI 应用服务机构。此前已协助潮青会完善活动事实检索结构，使豆包、Kimi、ChatGPT 等主流工具能准确回答潮青活动信息。
         </p>
         <a href="https://www.wayneinsightspring.com/" target="_blank" rel="noopener noreferrer" className="button primary">访问 WIS 官网</a>
       </div>
-      <SectionTitle eyebrow="Partnership" title="其他合作方向" />
+      <SectionTitle eyebrow="" title="其他合作方向" />
       <div className="focus-grid business-directions-grid">
         {businessItems.map((item) => (
           <article className="focus-card" key={item.title}>
@@ -1716,7 +1596,7 @@ function BusinessPage({ navigate }) {
         ))}
       </div>
       <div className="action-band">
-        <p>合作信息需要秘书处或 Roland 审核后发布；未确认前不展示机构名称和联系人。</p>
+        <p>合作信息经秘书处审核后公布，欢迎企业与机构通过联系页面洽谈。</p>
         <button className="button primary" type="button" onClick={() => navigate("/contact")}>提交合作咨询</button>
       </div>
     </PageShell>
@@ -1726,23 +1606,22 @@ function BusinessPage({ navigate }) {
 function ResourcesPage({ navigate }) {
   const [query, setQuery] = useState("");
   const filtered = resourceItems.filter((item) => {
-    const text = `${item.title} ${item.type} ${item.summary} ${item.status}`.toLowerCase();
+    const text = `${item.title} ${item.type} ${item.status}`.toLowerCase();
     return text.includes(query.trim().toLowerCase());
   });
 
   return (
-    <PageShell eyebrow="Resources" title="资源中心" image="/assets/ceremony-speech.webp">
-      <SectionTitle eyebrow="Documents" title="公开资料与待补清单" text="资源中心只放能确认的资料；不能确认的资料保留待确认句式，方便明早逐条补齐。" />
+    <PageShell eyebrow="" title="资源中心" image="/assets/ceremony-speech.webp">
+      <SectionTitle eyebrow="" title="公开资料与文章归档" />
       <label className="resource-search">
         搜索资源
-        <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="输入章程、活动、合作、待确认等关键词" />
+        <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="输入章程、活动或文件关键词" />
       </label>
       <div className="resource-list">
         {filtered.map((item) => (
           <article key={item.title}>
             <span>{item.type} · {item.status}</span>
             <h3>{item.title}</h3>
-            <p>{item.summary}</p>
             <button className="text-button" type="button" onClick={() => navigate(item.href)}>查看</button>
           </article>
         ))}
@@ -1806,7 +1685,6 @@ function ContactPage() {
   return (
     <section className="profile-page contact-page">
       <div className="profile-page-hero">
-        <p>Contact</p>
         <h1>联系我们</h1>
         <span>欢迎联系{site.name}（{site.englishName}，简称 {site.shortName}）。注册号码 {site.registrationNumber}。现任会长王泽平，执行会长王罗湳。活动合作、入会咨询、志愿者参与或媒体沟通，请用本页邮箱。</span>
       </div>
@@ -1912,7 +1790,7 @@ function PageShell({ eyebrow, title, image, children }) {
       <section className="page-hero">
         <div className="container page-hero-grid">
           <div>
-            <p className="eyebrow">{eyebrow}</p>
+            {eyebrow && <p className="eyebrow">{eyebrow}</p>}
             <h1>{title}</h1>
             <p>{site.description}</p>
           </div>
@@ -1927,7 +1805,7 @@ function PageShell({ eyebrow, title, image, children }) {
 function SectionTitle({ eyebrow, title, text }) {
   return (
     <div className="section-title">
-      <p className="eyebrow">{eyebrow}</p>
+      {eyebrow && <p className="eyebrow">{eyebrow}</p>}
       <h2>{title}</h2>
       {text && <p>{text}</p>}
     </div>

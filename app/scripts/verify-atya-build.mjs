@@ -270,7 +270,6 @@ for (const expected of [
   "乡音相连，共筑未来",
   "澳洲潮汕同乡会青年会代表团澳洲潮州同乡会馆参访",
   "《给阿嬷的情书》昆士兰州首映礼",
-  "【待确认：",
 ]) {
   assertIncludes(builtText, expected, "dist build");
 }
